@@ -13,17 +13,17 @@ its sounds **and** its patterns.
 
 ## Download and install
 
-πTToresQ **1.0.0** — [release v1.0.0](https://github.com/timomacquis/piTToresQ-MPC/releases/tag/v1.0.0):
+πTToresQ **1.1.1** — [release v1.1.1](https://github.com/timomacquis/piTToresQ-MPC/releases/tag/v1.1.1):
 
 | Device generation | Download |
 | --- | --- |
-| **Gen1 / Force** (ARM32) and **Gen2** (ARM64, not tested on hardware) | [piTToresQ-1.0.0-mpc-sdk.zip](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-mpc-sdk.zip) |
+| **Gen1 / Force** (ARM32) and **Gen2** (ARM64, not tested on hardware) | [piTToresQ-1.1.1-mpc-sdk.zip](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.1.1/piTToresQ-1.1.1-mpc-sdk.zip) |
 
 Unzip, copy the folder **`Timo - VST - πTToresQ`** into **`VST2 Plugins`** at the root of a drive (User Memory:
 `/sdcard/VST2 Plugins`), then restart MPC. This is the installation method defined by Akai's plugin SDK: no installer
 script, no `Synths` folder, no MPC.settings entry. [Installation and removal](docs/INSTALLATION.md).
 
-[User manual](docs/MANUAL.md) ([PDF](docs/πTToresQ-MANUAL.pdf)) · [Mode d’emploi](docs/MODE-EMPLOI.md) ([PDF](docs/πTToresQ-MODE-EMPLOI.pdf)) · [Release notes](docs/RELEASE-NOTES.md)
+[User manual](docs/MANUAL.md) ([PDF](docs/manuals/1.1.1/piTToresQ-1.1.1-User-manual-EN.pdf)) · [Mode d’emploi](docs/MODE-EMPLOI.md) ([PDF](docs/manuals/1.1.1/piTToresQ-1.1.1-Mode-emploi-FR.pdf)) · [Release notes](docs/RELEASE-NOTES.md)
 
 ## Play
 
@@ -41,7 +41,7 @@ script, no `Synths` folder, no MPC.settings entry. [Installation and removal](do
 
 ## Status
 
-Version 1.0.0 introduces a redesigned native skin, contextual mixer Q-Links and updated sound and effect graphs. Force Gen1 (ARM32) tested on the device; Gen2 (ARM64) untested.
+Version 1.1.1 brings a redesigned interface with large knobs and graphs, and shows the next pattern while a chain plays. The sound is unchanged. Force Gen1 (ARM32) tested on the device; Gen2 (ARM64) untested.
 See the [release notes](docs/RELEASE-NOTES.md).
 
 ## Legal

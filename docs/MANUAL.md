@@ -1,6 +1,6 @@
 # πTToresQ — user manual
 
-*Version 1.0.0 · Akai Force (Gen1) and MPC · December 2026*
+*Version 1.1.1 · Akai Force (Gen1) and MPC · December 2026*
 
 πTToresQ is an **8-voice drum machine** with its own **pattern sequencer**. It reads **Patternarium**
 kits (`.mtpreset`) with their sounds **and** their patterns, and plays them faithfully.
@@ -40,8 +40,6 @@ Force sequencer, alongside the built-in sequencer.
 
 The tabs are at the bottom of the screen: BANK, PATTERN, MIXER, TONE, NOISE, then **>** for CHARACTER and EFFECTS.
 
-![PRESET](images/preset-menu.png)
-
 ## 2. Interface colours
 
 Each voice has its own colour, repeated on the pads of every page, in the pattern grid and on the MIXER strips. The
@@ -54,36 +52,36 @@ Buttons are grouped into families, recognisable by their outline:
 
 | Outline | Family | Examples |
 |---|---|---|
-| Blue | Mode, value choice | TRIG / ACCENT / FILL / SELECT, SOURCE, SOUND · A / B, PITCH MODE, FILTER MODE |
-| Verdigris | Playback | PLAYHEAD, TRIGGER, effect ON, chain « > » |
-| Off-white / red | Mute / solo | MUTE / SOLO, M / S: outline at rest, filled with their colour when active |
-| Grey | Actions | COPY / PASTE / CLEAR (PAT, TRK), CLEAR STEP, IMPORT KIT, ALTER, RAND VOICE |
-| Matte gold | Selected pattern, MASTER | |
+| Blue | Mode, value choice | TRIG / ACCENT / FILL / SELECT, SYNTH / WAVETABLE, pitch, filter and envelope modes, PLAYHEAD, SOUND A / B, selected pattern |
+| Green | On / off | Effect ON, SYNC, STEREO, TRIGGER, chain « > » |
+| Off-white / red | Mute / solo | MUTE / SOLO, M / S: dark at rest, filled with their colour when active |
+| Grey | Actions | COPY / PASTE / CLEAR (PATTERN, TRK), CLEAR STEP, IMPORT KIT, ALTER, RAND VOICE |
 
-An **active button lights up** in its family colour. Selectors (PITCH MODE, FILTER MODE…) open a small
+An **active button lights up** in its family colour. Buttons with an arrow (TABLE, SCAN, PLAYHEAD, TYPE) open a small
 panel: tap an option, or **CLOSE** to leave without changing anything.
 
 ## 3. BANK — patterns, chains and timing
 
-![BANK](images/bank.png)
+![BANK](images/1.1.1/bank.png)
 
 A kit holds **twelve patterns, A to L**, of up to 16 steps.
 
-- **Select a pattern**: tap it; it lights up in gold. During playback, the new pattern starts **at the end of the
-  current one**. The playing pattern has a gold ring.
+- **Select a pattern**: tap it; it lights up in blue and becomes the one you edit. During playback, it starts **at the end
+  of the current pattern or chain**. If it belongs to the chain that is playing, playback simply continues.
+- **Follow playback**: an **orange light** marks the playing pattern. The **flashing orange frame** shows the next one.
 - **Chain**: a pattern's small **>** button chains it to the next one (lit = chained). A > B > C plays A, then B, then
-  C, then starts again.
+  C, then starts again. The chain plays to its end, even if the Force sequence loops sooner.
 - **LENGTH**: length of the selected pattern, 1 to 16 steps.
 - **STEP RATE**: step duration (1/8, 1/8T, 1/16, 1/16T, 1/32).
 - **SWING**: delays every other step.
 - **FILL RATE**: roll speed (steps marked FILL), ×2 to ×8.
-- **MASTER**: overall kit volume.
-- The line under the knobs shows the pattern waiting to start (« NEXT : B ») and the current chain (« CHAIN A>D »).
-- **COPY PAT / PASTE PAT / CLEAR PAT**: copy, paste or clear the selected pattern.
+- **VOLUME** (MASTER): overall kit volume, with its stereo meter.
+- The text at the top right shows the pattern waiting to start (« QUEUED : H ») and the current chain (« CHAIN A>D »).
+- **COPY PATTERN / PASTE PATTERN / CLEAR PATTERN**: copy, paste or clear the selected pattern.
 
 ### Importing a Patternarium kit
 
-![IMPORT KIT](images/import-kit.png)
+![IMPORT KIT](images/1.1.1/import-kit.png)
 
 **IMPORT KIT** opens the browser on **Patternarium** kits (**`.mtpreset`** files). **USER / SD** and **DRIVES**
 choose the drive, **UP** goes up one folder, **PREVIOUS / NEXT** change page, **CLOSE** closes. Tapping a file loads
@@ -92,21 +90,19 @@ designed. The status line reports the result, or why a file was refused (a refus
 
 ## 4. PATTERN — writing steps
 
-![PATTERN](images/pattern.png)
+![PATTERN](images/1.1.1/pattern.png)
 
 **The grid at the top** shows the eight tracks of the selected pattern, each in its colour, **in the order they
 play**:
 
-- coloured cell = hit; **light line at the top** = accent; **two amber dots** = roll (FILL);
+- coloured cell = hit; **light line at the top** = accent; **three amber marks** = roll (FILL);
 - dimmed cell = beyond the track's length;
-- **anthracite outline** on a cell = step being played (each track has its own playhead);
+- **dark frame** on a cell = step being played (each track has its own playhead);
 - a track set with **ROTATE** appears shifted, and with **AUTO ROT** it turns one more notch on every pass.
 
-![PATTERN — playing](images/pattern-playing.png)
+During playback, the dark frame moves across the grid and across the selected track’s row of 16 steps.
 
-During playback, the anthracite outline moves across the grid and across the selected track’s row of 16 steps.
-
-Tap **A01 to A08** to choose the track to edit.
+Tap one of the **eight pads** at the bottom to choose the track to edit. The 16 large steps line up under the grid.
 
 **The 16 large steps** show the selected track as written (without rotation) and edit it according to the lit mode:
 
@@ -132,9 +128,9 @@ that is how you build polyrhythms.
 - **PROBABILITY**: chance that each hit of the track plays, 0 to 100 %.
 - **HUMANIZE**: small variations of velocity (up to ±25 %) and timing (up to ±10 % of a step).
 
-**PLAYHEAD** opens the list of play directions; the chosen one is shown next to it:
+**PLAYHEAD** shows the play direction; tap it to choose another:
 
-![PLAYHEAD](images/playhead.png)
+![PLAYHEAD](images/1.1.1/playhead.png)
 
 - **FWD**: forwards;
 - **REV**: backwards;
@@ -147,9 +143,9 @@ that is how you build polyrhythms.
 
 ### Step settings (SELECT)
 
-![PATTERN — SELECT](images/pattern-select.png)
+![PATTERN — SELECT](images/1.1.1/pattern-select.png)
 
-Light **SELECT**, then tap a large step: it is outlined in gold, in the large steps and in the grid. The row of knobs
+Light **SELECT**, then tap a large step: it is outlined in orange, in the large steps and in the grid. The row of knobs
 (and the Q-Links) then sets **that step**:
 
 - **STEP**: the chosen step and its track (« 8 · A01 »); turn it to move from step to step;
@@ -159,41 +155,36 @@ Light **SELECT**, then tap a large step: it is outlined in gold, in the large st
 - **CONDITION**: ALWAYS, **A:B** (plays on pass A of a cycle of B passes: 1:2 every other pass, 2:4 on the second
   pass out of four…), **1ST** (first pass only), **NOT 1ST** (never on the first pass).
 
-A **gold corner** marks the large steps that have their own settings and, on the chosen step, the knobs whose value
-was changed. **CLEAR STEP**, in the middle of the bottom row, resets the chosen step. Go back to TRIG to
+An **orange corner** marks the large steps that have their own settings. On the chosen step, an **orange dot** marks the
+knobs whose value was changed. **CLEAR STEP**, to the right of the knobs, resets the chosen step. Go back to TRIG to
 write hits; for a roll, use FILL.
 
 ## 5. TONE — the voice source
 
-The **SOURCE** button shows the source of the selected voice, **SYNTH** or **WAVETABLE**; each press switches to
-the other. Each voice makes its own choice. The
+Two buttons choose the voice source: **SYNTH** or **WAVETABLE**. Each voice makes its own choice. The
 right-hand side (envelope and pitch) is shared by both sources.
 
 ### SYNTH
 
-![TONE — SYNTH](images/tone-synth.png)
+![TONE — SYNTH](images/1.1.1/tone-synth.png)
 
 - **FREQUENCY**: oscillator pitch.
 - **WAVE MORPH**: moves from sine to triangle to sawtooth.
-- **AMP ATTACK / AMP DECAY**: rise and fall of the volume. The DECAY shown is the time to fall by 60 dB.
-- **PITCH MODE**: how the pitch moves:
+- **ATTACK / DECAY** (AMP): rise and fall of the volume. The DECAY shown is the time to fall by 60 dB.
+- **DECAY / SINE / NOISE** (PITCH): how the pitch moves:
   - **DECAY**: a sweep that falls back (kicks, toms);
   - **SINE**: vibrato;
   - **NOISE**: random pitch, drawn RATE times per second.
-- **PITCH AMOUNT**: size of the movement, in semitones, up or down.
-- **PITCH TIME / RATE**: sweep time (DECAY) or speed (SINE, NOISE).
-- **PITCH VELOCITY**: the harder the hit, the wider the pitch movement.
-
-![PITCH MODE](images/pitch-mode.png)
+- **AMOUNT**: size of the movement, in semitones, up or down.
+- **TIME / RATE**: sweep time (DECAY) or speed (SINE, NOISE).
+- **VELOCITY**: the harder the hit, the wider the pitch movement.
 
 ### WAVETABLE
 
-![TONE — WAVETABLE](images/tone-wavetable.png)
-
-![TABLE](images/wavetable-table.png)
+![TONE — WAVETABLE](images/1.1.1/tone-wavetable.png)
 
 - **TABLE**: PWM, HARMONICS, FORMANT, SYNC, FOLD, CRUSH, FM or NOISE (16 waveforms per table).
-- **POS**: start position in the table; the display shows the waveform.
+- **POS**: start position in the table; the display shows the waveform in orange. Drag across it to change POS.
 - **END**: end position.
 - **SCAN TIME**: time to travel from POS to END (1 to 10,000 ms), restarted on every hit.
 - **SCAN**: ONE (one way), LOOP (starts again) or PING-PONG (back and forth).
@@ -205,7 +196,7 @@ For a fixed timbre, set END to the same value as POS.
 At the bottom of each sound page:
 
 - **MUTE / SOLO** for the selected voice, and **TRIGGER** to hear it;
-- **SOUND · A / B**: each voice has two complete sounds; the button shows the current one, each press switches;
+- **SOUND A / SOUND B**: each voice has two complete sounds; the button shows the current one, each press switches;
 - **ALTER**: a slight variation of the sound;
 - **RAND VOICE**: a brand-new sound.
 
@@ -213,72 +204,66 @@ These buttons leave level, pan, sends and effects untouched.
 
 ## 6. NOISE — the noise
 
-![NOISE](images/noise.png)
+![NOISE](images/1.1.1/noise.png)
 
-- **NOISE MIX**: amount of noise against the oscillator. At 50 %, both are at full level.
-- **FILTER MODE**: LP, BP or HP.
+- **NOISE MIX**: amount of noise against the oscillator. At 50 %, both are at full level. The OSC and NOISE
+  blocks show the balance.
+- **LP / BP / HP**: filter type. The graph shows the response, including resonance.
 - **CUTOFF / RESONANCE**: filter frequency and resonance (Q from 0.1 to 10,000).
-- **NOISE ATTACK / NOISE DECAY**: noise envelope.
-- **NOISE ENVELOPE**:
+- **ATTACK / DECAY**: noise envelope.
+- **Envelope shape**:
   - **EXP**: natural decay;
   - **LINEAR**: straight decay;
   - **MOD**: repeated bursts during the attack, ideal for claps.
-- **STEREO NOISE**: different noise on the left and right (the button lights up when active).
-
-![FILTER MODE](images/filter-mode.png) ![NOISE ENVELOPE](images/noise-envelope.png)
+- **STEREO**: different noise on the left and right (the button lights up when active).
 
 ## 7. CHARACTER — colour, level, velocity
 
-![CHARACTER](images/character.png)
+![CHARACTER](images/1.1.1/character.png)
 
 - **DRIVE**: distortion, 0 to 100 %.
-- **EQ FREQUENCY / EQ GAIN**: one EQ band (±40 dB).
-- **LEVEL**: voice level, from −inf to +10 dB (also set on the MIXER).
-- **OSC VELOCITY / NOISE VELOCITY**: how much the oscillator and the noise respond to how hard you hit.
+- **FREQUENCY / GAIN**: one EQ band (±40 dB).
+- **LEVEL**: voice level, from −inf to +10 dB (also set on the MIXER), with the voice meter.
+- **OSC / NOISE** (VELOCITY): how much the oscillator and the noise respond to how hard you hit, from *soft* to *hard* on
+  the graph.
 - **PAN**: stereo position.
 - **CHOKE GROUP**: voices in the same group cut each other off (open / closed hi-hat).
 
-![CHOKE GROUP](images/choke-group.png)
-
 ## 8. EFFECTS — reverb and delay
 
-![EFFECTS](images/effects.png)
+![EFFECTS](images/1.1.1/effects.png)
 
 The eight voices share a **reverb** (Tidal Verb) and a **delay** (Dub Station). Each voice sends more or less signal
 to them with its **REV** and **DEL** knobs on the MIXER; each effect's return level is also set on the MIXER.
 
 **Reverb**
 
-- **TYPE** (« TYPE · HALL » field next to the title): ROOM, HALL, SPRING, PLATE, MODULATED, REVERSE, HALO, HALO+, ABYSS, CASCADE.
+- **TYPE** (top left): ROOM, HALL, SPRING, PLATE, MODULATED, REVERSE, HALO, HALO+, ABYSS, CASCADE.
 - **DECAY**: tail length.
 - **LIVELINESS**: movement in the tail.
 - **WARMTH**: warmth of the tail.
 - **ON**: turns the effect on or off.
 
-![REVERB TYPE](images/reverb-type.png)
-
 **Delay**
 
-- **TIME · SYNC / FREE**: time locked to the tempo, or free; each press switches.
-- **TIME**: in SYNC, from 1/16 to one bar (D = dotted); in FREE, from 10 to 2,000 ms.
+- **SYNC**: lit, the time is locked to the tempo; unlit, it is free.
+- **TIME**: with SYNC, from 1/16 to one bar (D = dotted); without SYNC, from 10 to 2,000 ms.
 - **FEEDBACK**: number of repeats, up to 120 % for dub self-oscillation.
 - **FILTER LP / HP**: low-pass (LP) to the left, high-pass (HP) to the right, in %; OFF in the centre.
 - **ON**: turns the effect on or off.
 
-In SYNC, TIME steps through tempo divisions. In FREE, it sets the interval in milliseconds. DELAY REPEATS shows echo spacing on a fixed linear scale, and REVERB TAIL shows the decay for the selected reverb type.
-
-![DELAY · SYNC](images/effects-sync.png)
+REPEATS shows the echoes over time, and TAIL shows the decay for the selected reverb type.
 
 ## 9. MIXER — the mixing desk
 
-![MIXER](images/mixer.png)
+![MIXER](images/1.1.1/mixer.png)
 
 One strip per voice, under its pad:
 
 - **REV / DEL**: sends to the reverb and the delay;
-- **PAN**: dotted slider; the small pointer shows the position;
-- segmented **meter** in the voice colour: what the voice sends to the output;
-- thin **fader** with a handle, below: level (LEVEL), value in dB below;
+- **PAN**: horizontal slider;
+- **meter** in the voice colour: what the voice sends to the output;
+- **fader**: level (LEVEL), value in dB below;
 - **M / S**: mute (white) and solo (red), filled when active (several solos allowed; mute wins).
 
 On the right, **DELAY** and **REVERB** set the effects' return levels, and **MASTER** the overall volume: large
@@ -296,7 +281,7 @@ The Force encoders follow the displayed tab, from left to right:
 | TONE · SYNTH | Frequency · Wave Morph · Amp Attack · Amp Decay · Pitch Amount · Pitch Time / Rate · Pitch Velocity |
 | TONE · WAVETABLE | Frequency · Pos · End · Scan Time · Amp Attack · Amp Decay · Pitch Amount · Pitch Time / Rate (Pitch Velocity 9th) |
 | NOISE | Noise Mix · Cutoff · Resonance · Noise Attack · Noise Decay |
-| CHARACTER | Drive · EQ Frequency · EQ Gain · Level · Osc Velocity · Noise Velocity · Pan |
+| CHARACTER | Drive · EQ Frequency · EQ Gain · Osc Velocity · Noise Velocity · Level · Pan |
 | EFFECTS | Decay · Liveliness · Warmth · — · Time · Feedback · Filter |
 | MIXER · A · Channel | Level · Pan · Rev Send · Del Send · — · Mute · Solo · — |
 | MIXER · A · Console | Level A01 to A08 |

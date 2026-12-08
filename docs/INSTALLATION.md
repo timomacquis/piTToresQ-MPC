@@ -1,4 +1,4 @@
-# Installation · πTToresQ 1.0.0
+# Installation · πTToresQ 1.1.1
 
 ## Français
 

@@ -10,11 +10,11 @@ Le menu PRESET contient **250 kits [Patternarium](https://soniccharge.com/patter
 
 ## Télécharger et installer
 
-[Release 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/releases/tag/v1.0.0) · [ZIP Gen1 et Gen2](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-mpc-sdk.zip)
+[Release 1.1.1](https://github.com/timomacquis/piTToresQ-MPC/releases/tag/v1.1.1) · [ZIP Gen1 et Gen2](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.1.1/piTToresQ-1.1.1-mpc-sdk.zip)
 
 Décompressez l’archive, copiez le dossier **`Timo - VST - πTToresQ`** dans **`VST2 Plugins`** à la racine d’un support, puis relancez MPC. Le paquet contient les deux binaires ARM32 et ARM64. La version Gen1 a été installée sur Force. La version Gen2 a été compilée et reste à tester sur appareil.
 
-[Mode d’emploi FR](docs/MODE-EMPLOI.md) ([PDF](docs/πTToresQ-MODE-EMPLOI.pdf)) · [User manual EN](docs/MANUAL.md) ([PDF](docs/πTToresQ-MANUAL.pdf)) · [Installation](docs/INSTALLATION.md) · [Notes de version](docs/RELEASE-NOTES.md)
+[Mode d’emploi FR](docs/MODE-EMPLOI.md) ([PDF](docs/manuals/1.1.1/piTToresQ-1.1.1-Mode-emploi-FR.pdf)) · [User manual EN](docs/MANUAL.md) ([PDF](docs/manuals/1.1.1/piTToresQ-1.1.1-User-manual-EN.pdf)) · [Installation](docs/INSTALLATION.md) · [Notes de version](docs/RELEASE-NOTES.md)
 
 ## Jouer
 
